@@ -1,1 +1,70 @@
 /* Your CSS here. */
+
+body {
+    margin: 0;
+    padding: 0;
+    background-color: white;
+    font-family: 'Times New Roman', serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+.card {
+    background-color: #5789bc;
+    width: 1000px;
+    min-height: 600px;
+    max-height: 800px;
+    margin: 40px;
+    padding:40px;
+    text-align: center;
+}
+
+.icon{
+    width:150px;
+    height:150px;
+}
+
+h1 {
+    color: #ffffff;
+    font-size: 40px;
+    font-weight: 600;
+    margin: 5px 0 10px 0;
+}
+
+.email {
+    color: #d0edff;
+    font-style: italic;
+    font-size: 18px;
+    margin: 0 0 15px 0;
+}
+
+.github-link {
+    color: #eed247;
+    text-decoration: underline;
+    font-size: 15px;
+    display: block;
+    margin-bottom: 25px;
+}
+
+.github-link:hover {
+    color: #0a334e;
+}
+
+.github-link:visited {
+    color: #a037b0;
+}
+
+.bio {
+    color: white;
+    font-size: 1em;
+    line-height: 1.6;
+    margin: 0 0 30px 0;
+    text-align: left;
+}
+
+#highlight {
+    color: #ffed92;
+    font-weight: bold;
+}
